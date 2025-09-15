@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zahraa Mohamed - CV</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      color: #fff;
+      text-align: center;
+      padding: 3rem 1rem;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      font-size: 1.2rem;
+      margin-top: .5rem;
+    }
+    section {
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 1rem 2rem;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    }
+    h2 {
+      color: #2575fc;
+      border-bottom: 2px solid #eee;
+      padding-bottom: .5rem;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li::before {
+      content: "✔";
+      margin-right: 8px;
+      color: #2575fc;
+    }
+    .contact a {
+      color: #2575fc;
+      text-decoration: none;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Zahraa Mohamed</h1>
+    <p>Motivated graduate eager to explore new opportunities and contribute with dedication and creativity.</p>
+  </header>
+
+  <section>
+    <h2>Education</h2>
+    <p>High School Graduate</p>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    <ul>
+      <li>Volunteering in community support activities</li>
+      <li>Assisting with student projects and events</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <ul>
+      <li>Strong communication & teamwork</li>
+      <li>Problem-solving and adaptability</li>
+      <li>Microsoft Office & digital tools</li>
+      <li>Creative thinking & leadership potential</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Languages</h2>
+    <ul>
+      <li>Arabic – Native</li>
+      <li>English – Very Good</li>
+    </ul>
+  </section>
+
+  <section class="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:hhzee.alrubaiehh@gmail.com">hhzee.alrubaiehh@gmail.com</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Zahraa Mohamed</p>
+  </footer>
+</body>
+</html>
